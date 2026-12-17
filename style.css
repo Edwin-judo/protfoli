@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #101820;
+    color: white;
+}
+
+/* Navigation bar */
+nav {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #192734;
+}
+
+.logo {
+    color: #00d9ff;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #00d9ff;
+}
+
+/* Home page */
+.home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 40px;
+}
+
+.intro {
+    max-width: 550px;
+}
+
+.intro h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.intro h1 span {
+    color: #00d9ff;
+}
+
+.intro h2 {
+    margin-bottom: 20px;
+}
+
+.intro p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #00d9ff;
+    color: #101820;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/* Profile photo */
+.photo img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00d9ff;
+}
+
+/* Other pages */
+.content {
+    min-height: 85vh;
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.content h1 {
+    color: #00d9ff;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-list div {
+    background-color: #192734;
+    padding: 25px 40px;
+    border: 1px solid #00d9ff;
+    border-radius: 10px;
+}
+
+/* Projects */
+.project {
+    background-color: #192734;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+.project h2 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .intro h1 {
+        font-size: 32px;
+    }
+
+    .photo img {
+        width: 220px;
+        height: 220px;
+    }
+}
